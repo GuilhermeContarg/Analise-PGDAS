@@ -1,0 +1,5 @@
+{
+  "name": "PGDAS Auditor Pro",
+  "description": "A professional web-based tool to audit Simples Nacional (PGDAS) PDF reports. Automates cross-checking of declared revenue vs. calculated taxes, with AI-powered discrepancy analysis.",
+  "requestFramePermissions": []
+}
